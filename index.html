@@ -687,7 +687,7 @@
     .cat-picker-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
-      gap: 22px 16px;
+      gap: 16px 12px;
     }
 
     .cat-tile {
@@ -697,15 +697,15 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 10px;
+      gap: 7px;
       cursor: pointer;
       font-family: var(--ff-body);
       color: var(--ivory);
     }
 
     .cat-tile-photo {
-      width: 84px;
-      height: 84px;
+      width: 78px;
+      height: 78px;
       border-radius: 50%;
       overflow: hidden;
       background: var(--ink-soft);
@@ -738,23 +738,24 @@
     @media (max-width: 860px) {
       .cat-picker-grid {
         grid-template-columns: repeat(4, 1fr);
-        gap: 20px 12px;
+        gap: 14px 10px;
       }
 
       .cat-tile-photo {
-        width: 68px;
-        height: 68px;
+        width: 64px;
+        height: 64px;
       }
     }
 
     @media (max-width: 560px) {
       .cat-picker-grid {
         grid-template-columns: repeat(3, 1fr);
+        gap: 12px 8px;
       }
 
       .cat-tile-photo {
-        width: 62px;
-        height: 62px;
+        width: 58px;
+        height: 58px;
       }
 
       .cat-tile-label {
@@ -1005,7 +1006,7 @@
 
     /* ================= POPULAR PICKS ================= */
     .popular {
-      padding: 90px 0 100px;
+      padding: 90px 0 0;
     }
 
     .popular-scroll {
@@ -3076,11 +3077,11 @@
 
     .menu-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
+      gap: 11px;
     }
 
     .menu-category {
-      margin-bottom: 70px;
+      margin-bottom: 50px;
     }
 
     .menu-category-note {
@@ -3089,9 +3090,9 @@
 
     .menu-category .dish-card {
       min-height: 0;
-      padding: 18px 19px 16px;
-      border-radius: 14px;
-      gap: 9px;
+      padding: 14px 15px 12px;
+      border-radius: 12px;
+      gap: 6px;
       border: 1px solid rgba(201, 150, 44, .13);
       box-shadow: 0 10px 26px -22px rgba(0, 0, 0, .8);
     }
@@ -3104,7 +3105,7 @@
     .menu-category .dish-content {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 6px;
       padding: 0;
     }
 
@@ -3113,7 +3114,7 @@
     }
 
     .menu-category .dish-name {
-      font-size: 17px;
+      font-size: 16px;
       line-height: 1.25;
     }
 
@@ -3128,27 +3129,30 @@
     }
 
     .menu-category .dish-bottom {
-      margin-top: 2px;
+      margin-top: 0;
     }
 
     .menu-category .add-btn {
-      min-height: 38px;
-      padding: 9px 15px;
+      min-height: 34px;
+      padding: 7px 12px;
     }
 
-    /* Keep photography exclusive to Popular Picks */
-    .menu-section .dish-photo {
-      display: none !important;
+    .cat-picker .cat-tile-photo {
+      display: grid;
+      place-items: center;
+      color: #8e2323;
+      font-size: 24px;
+      font-weight: 900;
     }
 
-    .popular-scroll .dish-card.has-image {
-      overflow: hidden;
-      padding: 0;
-      min-height: 330px;
+    .popular-scroll .dish-card {
+      min-height: 0;
+      min-width: 250px;
+      max-width: 250px;
     }
 
-    .popular-scroll .dish-card.has-image .dish-content {
-      padding: 16px 18px 18px;
+    .popular-scroll .dish-card .dish-content {
+      padding: 18px;
     }
 
     /* Cleaner, tighter checkout form */
@@ -3256,15 +3260,15 @@
     @media(max-width:760px) {
       .menu-grid {
         grid-template-columns: 1fr;
-        gap: 12px;
+        gap: 9px;
       }
 
       .menu-category {
-        margin-bottom: 54px;
+        margin-bottom: 44px;
       }
 
       .menu-category .dish-card {
-        padding: 16px;
+        padding: 13px;
       }
 
       .menu-category .dish-desc {
@@ -3475,62 +3479,6 @@
       color: #4b463f !important;
     }
 
-
-    /* ================= ITEM PHOTOS =================
-       Use the supplied /assets photos on every menu food card. */
-    /* ================= CATEGORY MODAL + FULL MENU PHOTOS =================
-       Every food item card uses its mapped local /assets image. */
-    .dish-card.has-image {
-      overflow: hidden;
-      padding: 0;
-    }
-
-    .dish-card.has-image .dish-photo {
-      display: block !important;
-      width: 100%;
-      height: 165px;
-      flex: none;
-      overflow: hidden;
-      background: #33271d;
-    }
-
-    .dish-card.has-image .dish-photo img {
-      display: block !important;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .dish-card.has-image .dish-content {
-      padding: 16px 18px 18px;
-    }
-
-    .cat-modal-panel .menu-grid .dish-card.has-image {
-      min-height: 0;
-    }
-
-    .menu-section .menu-category .dish-card.has-image {
-      overflow: hidden;
-      padding: 0;
-    }
-
-    .menu-section .menu-category .dish-photo {
-      display: block !important;
-    }
-
-    .menu-section .menu-category .dish-content {
-      padding: 16px 18px 18px;
-    }
-
-    @media (max-width: 760px) {
-      .menu-section .menu-category .dish-photo {
-        height: 145px;
-      }
-
-      .menu-section .menu-category .dish-content {
-        padding: 15px 16px 17px;
-      }
-    }
 
     /* =========================================================
        OUT OF STOCK FLAG  (set  soldOut: false  on a menu item)
@@ -4220,7 +4168,13 @@
         MENU.splice(0, MENU.length, ...nextMenu);
         rebuildItemIndex();
       } catch (error) {
-        console.warn("Using embedded fallback menu:", error);
+        console.warn("Menu API unavailable; loading menu.json instead:", error);
+        const response = await fetch("/menu.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("Menu data unavailable");
+        const nextMenu = await response.json();
+        if (!Array.isArray(nextMenu)) throw new Error("Menu JSON response is not an array");
+        MENU.splice(0, MENU.length, ...nextMenu);
+        rebuildItemIndex();
       }
     }
 
@@ -4245,102 +4199,17 @@
     }
 
     /* ---------------- RENDER MENU ---------------- */
-    /* ---------------- LOCAL FOOD IMAGES ----------------
-       All food photos live in /assets next to index.html.
-       Images are assigned per menu item rather than by broad category,
-       so every menu dish can display its own photo. */
-    const FOOD_IMAGES = {
-      "p-chilli": "assets/Paneer chili.jpg.jpeg",
-      "veg-manch": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Manchurian.jpg",
-      "chilli-chicken": "assets/Chili chiken.jpg.jpeg",
-      "chicken-manch": "assets/Chiken manchurian .jpg.jpeg",
-      "chicken-majestic": "assets/dragon-chicken(11).jpg.jpeg",
-      "egg-bhaji": "assets/egg-pakoda-.jpg.jpeg",
-      "honey-chilli-potato": "https://static.toiimg.com/thumb/52532656.cms?height=340&imgsize=498654&width=509",
-      "dragon-paneer": "assets/Dragon paneer .jpeg",
-
-      "veg-fried-rice": "assets/Veg fried rice.jpg.jpeg",
-      "chicken-fried-rice": "assets/Final Chiken fried rice .jpg.jpeg",
-      "cegg-fried-rice": "assets/Chicken&egg fried-rice-recipe-3.jpg.jpeg",
-      "egg-fried-rice": "assets/Egg fried rice.png",
-      "paneer-fried-rice": "assets/Paneer rice.jpeg",
-      "veg-manch-fried-rice": "assets/Manchurian feied rice.jpg.jpeg",
-      "mushroom-rice": "assets/mushroom-rice-.jpg.jpeg",
-
-      "veg-noodles": "assets/veg noodles-recipe-9.jpg.jpeg",
-      "chicken-noodles": "assets/Chicken noodles.png",
-      "cegg-noodles": "assets/Chiken& egg noodle 220472523.jpg.jpeg",
-      "egg-noodles": "assets/Egg noodles .jpg.jpeg",
-      "paneer-noodles": "assets/Paneer noodles .jpg.jpeg",
-      "veg-manch-noodles": "assets/Veg manchurian noodles.jpg copy.jpeg",
-      "mushroom-noodles": "assets/mushroom-chow-mein-01.jpg.jpeg",
-      "veg-hakka-noodles": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Veg_Hakka_Noodles.jpg",
-      "chicken-hakka-noodles": "https://151408617.cdn6.editmysite.com/uploads/1/5/1/4/151408617/A7M6VWECOMWXUMX3QB5NAPN6.jpeg?optimize=medium&width=2400",
-      "egg-hakka-noodles": "assets/EggNoodles5.jpg.jpeg",
-
-      "paneer-butter-masala": "assets/Paneer-Butter-Masala .jpg.jpeg",
-      "kadai-paneer": "assets/Kadai-Paneer-Recipe.jpg.jpeg",
-      "sev-tamatar": "assets/sev-tamatar-sabzi.jpg.jpeg",
-      "bhindi-masala": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bhindi_Masala.jpg",
-      "rajma": "assets/Rajma-Masala.jpg.jpeg",
-      "chicken-bhuna": "assets/Chiken bhuna masala .webp",
-      "chicken-butter-masala": "assets/Butter-Chicken-1.jpg.jpeg",
-      "chicken-karai": "assets/Kadai chiken.jpg.jpeg",
-      "egg-kari": "assets/EggMasala4.jpg.jpeg",
-      "spice-special-egg-curry": "assets/Spice special egg curry.jpeg",
-
-      "rajma-chawal": "assets/rajma-chawal-1.jpg.jpeg",
-      "chole-chawal": "assets/Chole chawal.jpeg",
-      "amritsari-chole-bhature": "assets/Chole bhature.jpg.jpeg",
-      "jeera-dal-tadka": "assets/Jeera rice& dal tadka.jpg.jpeg",
-      "dal": "assets/Dal tadka.jpg.jpeg",
-      "plain-rice": "assets/Plain rice.jpeg",
-      "jeera-rice": "assets/Jeera rice.jpg.jpeg",
-      "extra-bhature": "assets/Extra Bhatura.jpg.jpeg",
-
-      "spice-special-paneer-masala": "assets/Spice sepcial panner masala-3.jpg.jpeg",
-      "spice-special-chicken-masala": "assets/Spice special CHICKEN masalaWebsite.jpg.jpeg",
-      "ghee-pepper-papadam-curry": "assets/Pappadam curry.jpg.jpeg",
-      "cheese-anguri": "assets/Cheese anguri.jpg.jpeg",
-
-      "french-fries": "assets/-French-Fries-.jpg.jpeg",
-      "loaded-cheese-fries": "assets/Loded Cheese-Fries-005.jpg.jpeg",
-      "peri-peri-chips": "assets/Peri peri french fries .jpeg",
-      "papadam-2pc": "assets/Pappadam.webp",
-      "chicken-samosa-3pc": "assets/chickensamosa1-1(1).jpg.jpeg",
-      "veg-samosa-3pc": "assets/Veg samosa1(1).jpg.jpeg",
-
-      "butter-naan": "https://upload.wikimedia.org/wikipedia/commons/7/79/Butter_Naan.jpg",
-      "garlic-naan": "assets/Garlic-Naan.jpg.jpeg",
-      "bhature": "assets/Extra Bhatura.jpg.jpeg",
-
-      "gulab-jamun": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gulab_Jamuns.jpg",
-      "salted-lassi": "assets/Salted lassi.jpg.jpeg",
-      "sweet-lassi": "assets/sweet-lassi (1).jpg.jpeg",
-      "mango-lassi": "assets/Mango lassi.jpg.jpeg",
-
-      "chilli-garlic-friedrice": "assets/Veg fried rice.jpg.jpeg",
-      "chilli-garlic-noodles": "assets/Veg noodles-recipe-9.jpg.jpeg"
-    };
-
-    function foodImageFor(item) {
-      return FOOD_IMAGES[item.id] || "assets/veg-manchurian-dry.webp";
-    }
-
-    function dishCard(item, withImage = true) {
+    function dishCard(item) {
       const soldOut = !!item.soldOut;
       const qty = soldOut ? 0 : (cart[item.id] || 0);
-      const imageBlock = withImage ? `<div class="dish-photo"><img src="${foodImageFor(item)}" alt="${item.name}" loading="lazy"></div>` : "";
       return `
-  <div class="dish-card${withImage ? " has-image" : ""}${soldOut ? " sold-out" : ""}" data-veg="${item.veg}" data-id="${item.id}">
+  <div class="dish-card${soldOut ? " sold-out" : ""}" data-veg="${item.veg}" data-id="${item.id}">
     ${soldOut ? '<span class="sold-out-badge">Out of Stock</span>' : ""}
-    ${imageBlock}
     <div class="dish-content">
       <div class="dish-top">
         <div class="dish-title-row">${vegIconSVG(item.veg)}<span class="dish-name">${item.name}</span></div>
         <span class="dish-price"><span class="price-final">${fmt(item.price)}</span></span>
       </div>
-      <p class="dish-desc">${item.desc}</p>
       <div class="dish-bottom">
         <div class="qty-stepper" data-id="${item.id}">
           <button type="button" class="qty-minus" aria-label="Decrease quantity"${soldOut ? " disabled" : ""}>−</button>
@@ -4355,10 +4224,8 @@
 
     function addonStrip(addon) {
       const qty = cart[addon.id] || 0;
-      const hasPhoto = !addon.id.startsWith("chilli-garlic-");
       return `
-  <div class="naan-strip${hasPhoto ? "" : " no-photo"}" data-id="${addon.id}">
-    ${hasPhoto ? `<div class="addon-photo"><img src="${foodImageFor(addon)}" alt="${addon.name}" loading="lazy"></div>` : ""}
+  <div class="naan-strip no-photo" data-id="${addon.id}">
     <div class="info">
       ${vegIconSVG(addon.veg)}
       <div>
@@ -4375,25 +4242,31 @@
   </div>`;
     }
 
-    /* image shown on each round category tile / modal header */
-    const CAT_TILE_IMAGES = {
-      starters: "assets/Paneer%20chili.jpg.jpeg",
-      noodles: "assets/Egg%20noodles%20.jpg.jpeg",
-      breads: "assets/Garlic-Naan.jpg.jpeg",
+    const CATEGORY_IMAGES = {
+      biryani: "assets/Chicken%26egg%20fried-rice-recipe-3.jpg.jpeg",
+      "veg-starters": "assets/Dragon%20paneer%20.jpeg",
+      "non-veg-starters": "assets/Chiken%20manchurian%20.jpg.jpeg",
       "fried-rice": "assets/Veg%20fried%20rice.jpg.jpeg",
-      curries: "assets/Paneer-Butter-Masala%20.jpg.jpeg",
-      "dal-rice": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=300&q=80",
-      specials: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=300&q=80",
-      sides: "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=300&q=80",
-      desserts: "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=300&q=80"
+      noodles: "assets/veg%20noodles-recipe-9.jpg.jpeg",
+      breakfast: "assets/Chole%20bhature.jpg.jpeg",
+      "veg-curries": "assets/Paneer-Butter-Masala%20.jpg.jpeg",
+      "non-veg-curries": "assets/Butter-Chicken-1.jpg.jpeg",
+      rice: "assets/Plain%20rice.jpeg",
+      snacks: "assets/Veg%20samosa1(1).jpg.jpeg",
+      breads: "assets/Garlic-Naan.jpg.jpeg",
+      desserts: "assets/Gulab-jamun-1-683x1024.jpg.jpeg",
+      milkshakes: "assets/Mango%20lassi.jpg.jpeg"
     };
 
     function renderCategoryPicker() {
       const grid = $("#catPickerGrid");
-      const categoryOrder = ["starters", "fried-rice", "noodles", "curries", "dal-rice", "specials", "sides", "breads", "desserts"];
-      grid.innerHTML = categoryOrder.map(id => MENU.find(cat => cat.id === id)).filter(Boolean).map(cat => `
+      grid.innerHTML = MENU.map(cat => `
     <button type="button" class="cat-tile" data-cat="${cat.id}">
-      <span class="cat-tile-photo"><img src="${CAT_TILE_IMAGES[cat.id] || FOOD_IMAGES.default}" alt="${cat.label}" loading="lazy"></span>
+      <span class="cat-tile-photo">
+        ${CATEGORY_IMAGES[cat.id]
+          ? `<img src="${CATEGORY_IMAGES[cat.id]}" alt="" loading="lazy">`
+          : `<span aria-hidden="true">${cat.label.slice(0, 1)}</span>`}
+      </span>
       <span class="cat-tile-label">${cat.label}</span>
     </button>`).join("");
 
@@ -4405,11 +4278,11 @@
     function categoryBodyHTML(cat) {
       let body = "";
       if (cat.items) {
-        body = `<div class="menu-grid">${cat.items.map(it => dishCard(it, true)).join("")}</div>`;
+        body = `<div class="menu-grid">${cat.items.map(dishCard).join("")}</div>`;
       } else if (cat.subgroups) {
         body = cat.subgroups.map(sg => `
       <p class="menu-subhead">${sg.label}</p>
-      <div class="menu-grid">${sg.items.map(it => dishCard(it, true)).join("")}</div>
+      <div class="menu-grid">${sg.items.map(dishCard).join("")}</div>
       ${sg.addon ? addonStrip(sg.addon) : ""}
     `).join("");
       }
@@ -4442,11 +4315,11 @@
       mount.innerHTML = MENU.map(cat => {
         let body = "";
         if (cat.items) {
-          body = `<div class="menu-grid">${cat.items.map(it => dishCard(it, true)).join("")}</div>`;
+          body = `<div class="menu-grid">${cat.items.map(dishCard).join("")}</div>`;
         } else if (cat.subgroups) {
           body = cat.subgroups.map(sg => `
         <p class="menu-subhead">${sg.label}</p>
-        <div class="menu-grid">${sg.items.map(it => dishCard(it, true)).join("")}</div>
+        <div class="menu-grid">${sg.items.map(dishCard).join("")}</div>
         ${sg.addon ? addonStrip(sg.addon) : ""}
       `).join("");
         }
@@ -4463,13 +4336,13 @@
     }
 
     /* ---------------- POPULAR PICKS ---------------- */
-    const POPULAR_IDS = ["chicken-bhuna", "amritsari-chole-bhature", "spice-special-egg-curry", "cheese-anguri", "chicken-majestic", "mango-lassi"];
+    const POPULAR_IDS = ["hyderabadi-chicken-dum-biryani", "veg-manchurian", "chicken-majestic", "butter-chicken", "ghee-karam-dosa", "mango-lassi"];
 
     function renderPopular() {
       const mount = $("#popularScroll");
       mount.innerHTML = POPULAR_IDS
         .filter(id => ITEM_INDEX[id])
-        .map(id => dishCard(ITEM_INDEX[id], true))
+        .map(id => dishCard(ITEM_INDEX[id]))
         .join("");
     }
 

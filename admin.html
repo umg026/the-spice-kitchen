@@ -196,7 +196,7 @@
       border-radius: 8px;
       padding: 14px;
       display: grid;
-      grid-template-columns: minmax(220px, 1fr) auto;
+      grid-template-columns: minmax(220px, 1fr) auto auto;
       gap: 12px;
       align-items: center;
       box-shadow: var(--shadow);
@@ -341,7 +341,7 @@
       <div class="topbar-inner">
         <div class="brand">
           <h1>Menu Dashboard</h1>
-          <p>Edit dishes, prices, veg labels and sold-out status.</p>
+          <p>Add categories, edit dishes and prices, and manage availability.</p>
         </div>
         <div class="actions">
           <a class="secondary" href="/" target="_blank" style="display:inline-grid;place-items:center;text-decoration:none;">Open Menu</a>
@@ -355,6 +355,7 @@
     <main class="main">
       <div class="tools">
         <input id="searchInput" placeholder="Search dishes or categories">
+        <button class="secondary" type="button" id="addCategoryBtn">Add Category</button>
         <p class="status" id="status">Loading menu...</p>
       </div>
       <div id="menuEditor"></div>
@@ -451,7 +452,10 @@
                 <label>Note</label>
                 <input data-kind="category" data-field="note" data-category="${categoryIndex}" value="${esc(category.note)}">
               </div>
-              ${category.items ? `<button class="secondary" type="button" data-action="add-item" data-category="${categoryIndex}" data-group="-1">Add Item</button>` : "<span></span>"}
+              <div class="actions">
+                ${category.items ? `<button class="secondary" type="button" data-action="add-item" data-category="${categoryIndex}" data-group="-1">Add Item</button>` : ""}
+                <button class="danger" type="button" data-action="delete-category" data-category="${categoryIndex}">Delete Category</button>
+              </div>
             </div>
             ${visibleGroups.map(group => `
               ${group.label ? `<div class="group-title">${esc(group.label)}</div>` : ""}
@@ -549,7 +553,11 @@
     editor.addEventListener("input", event => {
       const target = event.target;
       if (target.dataset.kind === "category") {
-        menu[Number(target.dataset.category)][target.dataset.field] = target.value;
+        const category = menu[Number(target.dataset.category)];
+        category[target.dataset.field] = target.value;
+        if (target.dataset.field === "label") {
+          target.closest(".category").querySelector(".category-title h2").textContent = target.value;
+        }
         markDirty();
         return;
       }
@@ -585,6 +593,15 @@
         render();
       }
 
+      if (button.dataset.action === "delete-category") {
+        const categoryIndex = Number(button.dataset.category);
+        const category = menu[categoryIndex];
+        if (!confirm(`Delete the "${category.label}" category and all its items?`)) return;
+        menu.splice(categoryIndex, 1);
+        markDirty();
+        render();
+      }
+
       if (button.dataset.action === "delete-item") {
         const row = button.closest(".item");
         const items = getItems(row.dataset.category, row.dataset.group);
@@ -595,6 +612,17 @@
     });
 
     searchInput.addEventListener("input", render);
+    document.getElementById("addCategoryBtn").addEventListener("click", () => {
+      menu.push({
+        id: "new-category-" + Date.now(),
+        label: "New Category",
+        num: String(menu.length + 1).padStart(2, "0"),
+        note: "",
+        items: []
+      });
+      markDirty();
+      render();
+    });
     document.getElementById("saveBtn").addEventListener("click", () => saveMenu().catch(error => setStatus(error.message)));
     document.getElementById("reloadBtn").addEventListener("click", () => {
       if (dirty && !confirm("Discard unsaved changes and reload menu.json?")) return;

@@ -1,483 +1,192 @@
 [
   {
-    "id": "starters",
-    "label": "Starters",
+    "id": "biryani",
+    "label": "Biryani",
     "num": "01",
-    "note": "Wok-fired and tandoor-fried, made to order.",
+    "note": "",
     "items": [
-      {
-        "id": "p-chilli",
-        "name": "Paneer Chilli",
-        "desc": "Crispy paneer tossed in a spicy chilli, garlic & soy sauce.",
-        "price": 6.99,
-        "veg": true
-      },
-      {
-        "id": "veg-manch",
-        "name": "Veg Manchurian",
-        "desc": "Crispy vegetable dumplings tossed in a rich Manchurian sauce.",
-        "price": 6.99,
-        "veg": true
-      },
-      {
-        "id": "chilli-chicken",
-        "name": "Chilli Chicken",
-        "desc": "Crispy chicken tossed with fresh chilli, peppers & Indo-Chinese sauce.",
-        "price": 6.99,
-        "veg": false
-      },
-      {
-        "id": "chicken-manch",
-        "name": "Chicken Manchurian",
-        "desc": "Tender chicken tossed in a rich, tangy Manchurian gravy.",
-        "price": 6.99,
-        "veg": false
-      },
-      {
-        "id": "chicken-majestic",
-        "name": "Dragon Chicken",
-        "desc": "Crispy chicken strips tossed in a creamy, spicy house sauce.",
-        "price": 6.99,
-        "veg": false
-      },
-      {
-        "id": "egg-bhaji",
-        "name": "Egg Pakoda",
-        "desc": "Hard-boiled eggs coated in a thick, seasoned chickpea flour (gram flour/besan) batter and deep-fried until golden brown and intensely crispy.",
-        "price": 1.99,
-        "veg": false
-      },
-      {
-        "id": "honey-chilli-potato",
-        "name": "Honey Chilli Potato",
-        "desc": "Crispy potato tossed in a sweet, spicy honey-chilli glaze.",
-        "price": 6.49,
-        "veg": true
-      },
-      {
-        "id": "dragon-paneer",
-        "name": "Dragon Paneer",
-        "desc": "Crispy paneer tossed in a fiery, tangy dragon sauce with peppers & spring onion.",
-        "price": 6.99,
-        "veg": true
-      }
+      { "id": "hyderabadi-chicken-dum-biryani", "name": "Hyderabadi Chicken Dum Biryani", "desc": "", "price": 5.99, "veg": false },
+      { "id": "aromas-special-65-biryani", "name": "Aromas Special 65 Biryani", "desc": "", "price": 6.99, "veg": false },
+      { "id": "aromas-special-biryani", "name": "Aromas Special Biryani", "desc": "Served with dum piece, 65 and boiled egg.", "price": 8.99, "veg": false }
+    ]
+  },
+  {
+    "id": "veg-starters",
+    "label": "Veg Starters",
+    "num": "02",
+    "note": "",
+    "items": [
+      { "id": "veg-manchurian", "name": "Veg Manchurian", "desc": "", "price": 5.99, "veg": true },
+      { "id": "gobi-manchurian", "name": "Gobi Manchurian", "desc": "", "price": 6.99, "veg": true },
+      { "id": "chilli-paneer", "name": "Chilli Paneer", "desc": "", "price": 6.99, "veg": true },
+      { "id": "dragon-paneer", "name": "Dragon Paneer", "desc": "", "price": 6.99, "veg": true },
+      { "id": "paneer-65", "name": "Paneer 65", "desc": "", "price": 6.99, "veg": true },
+      { "id": "soya-65", "name": "Soya 65", "desc": "", "price": 5.99, "veg": true },
+      { "id": "honey-chilli-potato", "name": "Honey Chilli Potato", "desc": "", "price": 4.99, "veg": true }
+    ]
+  },
+  {
+    "id": "non-veg-starters",
+    "label": "Non-Veg Starters",
+    "num": "03",
+    "note": "",
+    "items": [
+      { "id": "chicken-manchurian", "name": "Chicken Manchurian", "desc": "", "price": 5.99, "veg": false },
+      { "id": "chicken-majestic", "name": "Chicken Majestic", "desc": "", "price": 6.99, "veg": false },
+      { "id": "chilli-chicken", "name": "Chilli Chicken", "desc": "", "price": 5.99, "veg": false },
+      { "id": "paper-chicken", "name": "Paper Chicken", "desc": "", "price": 6.99, "veg": false },
+      { "id": "chicken-65", "name": "Chicken 65", "desc": "", "price": 5.99, "veg": false },
+      { "id": "chicken-pakora", "name": "Chicken Pakora", "desc": "", "price": 6.99, "veg": false },
+      { "id": "honey-chilli-chicken", "name": "Honey Chilli Chicken", "desc": "", "price": 5.99, "veg": false }
     ]
   },
   {
     "id": "fried-rice",
     "label": "Fried Rice",
     "num": "04",
-    "note": "Fragrant basmati, wok-tossed to order.",
+    "note": "All fried rice is available in Schezwan or Hakka style. Choose a style before ordering.",
     "items": [
-      {
-        "id": "veg-fried-rice",
-        "name": "Veg Fried Rice",
-        "desc": "Fragrant rice wok-tossed with garden vegetables & oriental seasoning.",
-        "price": 5.99,
-        "veg": true
-      },
-      {
-        "id": "chicken-fried-rice",
-        "name": "Chicken Fried Rice",
-        "desc": "Fragrant rice wok-tossed with tender chicken & fresh vegetables.",
-        "price": 6.99,
-        "veg": false
-      },
-      {
-        "id": "cegg-fried-rice",
-        "name": "C & Egg Fried Rice",
-        "desc": "Wok-tossed rice with chicken, egg & aromatic oriental seasoning.",
-        "price": 7.99,
-        "veg": false
-      },
-      {
-        "id": "egg-fried-rice",
-        "name": "Egg Fried Rice",
-        "desc": "Fluffy egg and fragrant rice wok-tossed with fresh vegetables.",
-        "price": 5.99,
-        "veg": true
-      },
-      {
-        "id": "paneer-fried-rice",
-        "name": "Paneer Fried Rice",
-        "desc": "Fragrant rice tossed with golden paneer, vegetables & oriental sauces.",
-        "price": 6.99,
-        "veg": true
-      },
-      {
-        "id": "veg-manch-fried-rice",
-        "name": "Veg Manchurian Fried Rice",
-        "desc": "Wok-tossed fried rice topped with crispy vegetable Manchurian.",
-        "price": 6.49,
-        "veg": true
-      },
-      {
-        "id": "mushroom-rice",
-        "name": "Mushroom Rice",
-        "desc": "Fragrant rice tossed with juicy mushrooms, vegetables & aromatic seasoning.",
-        "price": 5.99,
-        "veg": true
-      }
+      { "id": "chicken-fried-rice", "name": "Chicken Fried Rice", "desc": "", "price": 5.99, "veg": false },
+      { "id": "chicken-egg-fried-rice", "name": "Chicken and Egg Fried Rice", "desc": "", "price": 6.99, "veg": false },
+      { "id": "paneer-fried-rice", "name": "Paneer Fried Rice", "desc": "", "price": 6.99, "veg": true },
+      { "id": "kaju-paneer-fried-rice", "name": "Kaju Paneer Fried Rice", "desc": "", "price": 7.99, "veg": true },
+      { "id": "veg-manchurian-rice", "name": "Veg Manchurian Rice", "desc": "", "price": 5.99, "veg": true },
+      { "id": "prawn-fried-rice", "name": "Prawn Fried Rice", "desc": "", "price": 7.99, "veg": false },
+      { "id": "veg-fried-rice", "name": "Veg Fried Rice", "desc": "", "price": 4.99, "veg": true },
+      { "id": "egg-fried-rice", "name": "Egg Fried Rice", "desc": "", "price": 5.59, "veg": false }
     ]
   },
   {
     "id": "noodles",
     "label": "Noodles",
-    "num": "02",
-    "note": "Hakka-style noodles, wok-tossed to order.",
-    "items": [
-      {
-        "id": "veg-noodles",
-        "name": "Veg Noodles",
-        "desc": "Wok-tossed noodles with crunchy vegetables & oriental sauces.",
-        "price": 5.99,
-        "veg": true
-      },
-      {
-        "id": "chicken-noodles",
-        "name": "Chicken Noodles",
-        "desc": "Wok-tossed noodles with tender chicken, vegetables & spicy house sauce.",
-        "price": 6.99,
-        "veg": false
-      },
-      {
-        "id": "cegg-noodles",
-        "name": "C & Egg Noodles",
-        "desc": "Noodles tossed with chicken, egg, vegetables & oriental seasoning.",
-        "price": 7.99,
-        "veg": false
-      },
-      {
-        "id": "egg-noodles",
-        "name": "Egg Noodles",
-        "desc": "Noodles tossed with fluffy egg, vegetables & aromatic sauces.",
-        "price": 5.99,
-        "veg": true
-      },
-      {
-        "id": "paneer-noodles",
-        "name": "Paneer Noodles",
-        "desc": "Noodles tossed with paneer, crunchy vegetables & spicy Indo-Chinese sauce.",
-        "price": 6.99,
-        "veg": true
-      },
-      {
-        "id": "veg-manch-noodles",
-        "name": "Veg Manchurian Noodles",
-        "desc": "Wok-tossed noodles topped with crispy vegetable Manchurian.",
-        "price": 6.49,
-        "veg": true
-      },
-      {
-        "id": "mushroom-noodles",
-        "name": "Mushroom Noodles",
-        "desc": "Wok-tossed noodles with juicy mushrooms, vegetables & aromatic seasoning.",
-        "price": 5.99,
-        "veg": true
-      },
-      {
-        "id": "veg-hakka-noodles",
-        "name": "Veg Hakka Noodles",
-        "desc": "Classic Hakka-style noodles tossed with crisp vegetables & soy seasoning.",
-        "price": 5.99,
-        "veg": true
-      },
-      {
-        "id": "chicken-hakka-noodles",
-        "name": "Chicken Hakka Noodles",
-        "desc": "Classic Hakka-style noodles wok-tossed with chicken & soy seasoning.",
-        "price": 6.99,
-        "veg": false
-      },
-      {
-        "id": "egg-hakka-noodles",
-        "name": "Egg Hakka Noodles",
-        "desc": "Classic Hakka-style noodles wok-tossed with fluffy egg & soy seasoning.",
-        "price": 6.49,
-        "veg": false
-      }
-    ]
-  },
-  {
-    "id": "curries",
-    "label": "Curries",
     "num": "05",
-    "note": "Slow-cooked gravies, finished to order.",
-    "subgroups": [
-      {
-        "label": "Veg Curry",
-        "items": [
-          {
-            "id": "paneer-butter-masala",
-            "name": "Paneer Butter Masala",
-            "desc": "Soft paneer in a rich tomato-butter gravy finished with cream.",
-            "price": 7.99,
-            "veg": true
-          },
-          {
-            "id": "kadai-paneer",
-            "name": "Kadai Paneer",
-            "desc": "Paneer cooked with peppers, onion & freshly ground kadai spices.",
-            "price": 7.99,
-            "veg": true
-          },
-          {
-            "id": "sev-tamatar",
-            "name": "Sev Tamatar",
-            "desc": "Tangy tomato gravy topped with crispy sev & aromatic Indian spices.",
-            "price": 6.99,
-            "veg": true
-          },
-          {
-            "id": "bhindi-masala",
-            "name": "Bhindi Masala",
-            "desc": "Tender okra cooked with onion, tomato & traditional Indian spices.",
-            "price": 6.99,
-            "veg": true
-          },
-          {
-            "id": "rajma",
-            "name": "Rajma",
-            "desc": "Slow-cooked kidney beans in a rich, homestyle onion-tomato gravy.",
-            "price": 6.99,
-            "veg": true
-          },
-          {
-            "id": "amritsari-chole-bhature",
-            "name": "Amritsari Chole Bhature",
-            "desc": "Slow-cooked chickpeas in a bold Amritsari masala, served with fluffy fried bhature.",
-            "price": 7.99,
-            "veg": true
-          }
-        ]
-      },
-      {
-        "label": "Non-Veg Curry",
-        "items": [
-          {
-            "id": "chicken-bhuna",
-            "name": "Chicken Bhuna",
-            "desc": "Tender chicken simmered in a thick, richly spiced onion-tomato masala.",
-            "price": 7.99,
-            "veg": false
-          },
-          {
-            "id": "chicken-butter-masala",
-            "name": "Chicken Butter Masala",
-            "desc": "Tender chicken in a rich buttery tomato gravy finished with cream.",
-            "price": 7.99,
-            "veg": false
-          },
-          {
-            "id": "chicken-karai",
-            "name": "Chicken Karai",
-            "desc": "Tender chicken cooked with peppers, tomato, onion & bold kadai spices.",
-            "price": 7.99,
-            "veg": false
-          },
-          {
-            "id": "egg-kari",
-            "name": "Egg Kari",
-            "desc": "Boiled eggs simmered in a rich, aromatic onion-tomato curry.",
-            "price": 6.99,
-            "veg": false
-          },
-          {
-            "id": "spice-special-egg-curry",
-            "name": "Spice Special Egg Curry",
-            "desc": "Our house-special egg curry, simmered in a rich, bold masala gravy.",
-            "price": 7.49,
-            "veg": false
-          }
-        ]
-      }
+    "note": "All noodles are available in Schezwan or Hakka style. Choose a style before ordering.",
+    "items": [
+      { "id": "chicken-noodles", "name": "Chicken Noodles", "desc": "", "price": 5.99, "veg": false },
+      { "id": "chicken-egg-noodles", "name": "Chicken and Egg Noodles", "desc": "", "price": 6.99, "veg": false },
+      { "id": "paneer-noodles", "name": "Paneer Noodles", "desc": "", "price": 6.99, "veg": true },
+      { "id": "veg-noodles", "name": "Veg Noodles", "desc": "", "price": 4.99, "veg": true },
+      { "id": "egg-noodles", "name": "Egg Noodles", "desc": "", "price": 5.59, "veg": false },
+      { "id": "maggi", "name": "Maggi", "desc": "", "price": 3.59, "veg": true }
     ]
   },
   {
-    "id": "dal-rice",
-    "label": "Dal & Rice",
+    "id": "breakfast",
+    "label": "Breakfast (Tiffins)",
     "num": "06",
-    "note": "Comforting, homestyle & tempered with ghee.",
+    "note": "",
     "items": [
-      {
-        "id": "rajma-chawal",
-        "name": "Rajma Chawal",
-        "desc": "Comforting rajma served with fragrant steamed basmati rice.",
-        "price": 7.99,
-        "veg": true
-      },
-      {
-        "id": "chole-chawal",
-        "name": "Chole Chawal",
-        "desc": "Spiced Amritsari chole served with fluffy basmati rice.",
-        "price": 7.99,
-        "veg": true
-      },
-      {
-        "id": "jeera-dal-tadka",
-        "name": "Jeera Rice & Dal Tadka",
-        "desc": "Fragrant cumin rice served with creamy dal finished with a sizzling tadka.",
-        "price": 6.99,
-        "veg": true
-      },
-      {
-        "id": "dal",
-        "name": "Dal Tadka",
-        "desc": "Homestyle lentils slow-cooked with aromatic spices & a traditional tadka.",
-        "price": 5.99,
-        "veg": true
-      },
-      {
-        "id": "plain-rice",
-        "name": "Plain Rice",
-        "desc": "Fluffy steamed basmati rice, perfect with any curry.",
-        "price": 4.99,
-        "veg": true
-      },
-      {
-        "id": "jeera-rice",
-        "name": "Jeera Rice",
-        "desc": "Fragrant basmati rice tempered with roasted cumin & ghee.",
-        "price": 5.99,
-        "veg": true
-      }
+      { "id": "plain-dosa", "name": "Plain Dosa", "desc": "", "price": 3.99, "veg": true },
+      { "id": "egg-dosa", "name": "Egg Dosa", "desc": "", "price": 5.59, "veg": false },
+      { "id": "ghee-karam-dosa", "name": "Ghee Karam Dosa", "desc": "", "price": 4.99, "veg": true },
+      { "id": "paneer-dosa", "name": "Paneer Dosa", "desc": "", "price": 5.99, "veg": true },
+      { "id": "onion-dosa", "name": "Onion Dosa", "desc": "", "price": 4.99, "veg": true },
+      { "id": "masala-dosa", "name": "Masala Dosa", "desc": "", "price": 4.99, "veg": true },
+      { "id": "idli", "name": "Idli", "desc": "", "price": 3.99, "veg": true },
+      { "id": "ghee-idli", "name": "Ghee Idli", "desc": "", "price": 4.99, "veg": true },
+      { "id": "bread-omelette", "name": "Bread Omelette", "desc": "", "price": 3.59, "veg": false }
     ]
   },
   {
-    "id": "specials",
-    "label": "Chef's Specials",
+    "id": "veg-curries",
+    "label": "Veg Curries",
     "num": "07",
-    "note": "Signature dishes you won't find on every menu.",
+    "note": "",
     "items": [
-      {
-        "id": "spice-special-paneer-masala",
-        "name": "The Spice Special Paneer Masala",
-        "desc": "Our house-special paneer curry, simmered in a rich, bold masala gravy.",
-        "price": 7.99,
-        "veg": true
-      },
-      {
-        "id": "spice-special-chicken-masala",
-        "name": "The Spice Special Chicken Masala",
-        "desc": "Our house-special chicken curry, simmered in a rich, bold masala gravy.",
-        "price": 7.99,
-        "veg": false
-      },
-      {
-        "id": "ghee-pepper-papadam-curry",
-        "name": "Ghee Pepper Papadam Curry",
-        "desc": "Crisp papadam simmered in a peppery ghee-roasted curry, finished with cracked pepper.",
-        "price": 6.99,
-        "veg": true
-      },
-      {
-        "id": "cheese-anguri",
-        "name": "Cheese Anguri (Butter Masala)",
-        "desc": "Soft cheese dumplings in a rich, creamy butter masala gravy.",
-        "price": 8.99,
-        "veg": true
-      }
+      { "id": "karahi-paneer", "name": "Karahi Paneer", "desc": "", "price": 8.59, "veg": true },
+      { "id": "paneer-butter-masala", "name": "Paneer Butter Masala", "desc": "", "price": 8.59, "veg": true },
+      { "id": "punjabi-rajma-masala", "name": "Punjabi Rajma Masala", "desc": "", "price": 7.99, "veg": true },
+      { "id": "punjabi-chole-masala", "name": "Punjabi Chole Masala", "desc": "", "price": 7.99, "veg": true },
+      { "id": "bhindi-masala", "name": "Bhindi Masala", "desc": "", "price": 8.59, "veg": true },
+      { "id": "tadka-dal", "name": "Tadka Dal", "desc": "", "price": 5.99, "veg": true },
+      { "id": "sev-tamatar", "name": "Sev Tamatar", "desc": "", "price": 6.99, "veg": true },
+      { "id": "aloo-gobi", "name": "Aloo Gobi", "desc": "", "price": 5.99, "veg": true },
+      { "id": "aloo-masala", "name": "Aloo Masala", "desc": "", "price": 5.99, "veg": true }
     ]
   },
   {
-    "id": "sides",
-    "label": "Sides & Snacks",
+    "id": "non-veg-curries",
+    "label": "Non-Veg Curries",
     "num": "08",
-    "note": "Perfect on the side, or on their own.",
+    "note": "",
     "items": [
-      {
-        "id": "french-fries",
-        "name": "French Fries 🍟",
-        "desc": "Golden, crispy fries, lightly salted.",
-        "price": 2.99,
-        "veg": true
-      },
-      {
-        "id": "loaded-cheese-fries",
-        "name": "Loaded Cheese French Fries",
-        "desc": "Crispy fries loaded with melted cheese.",
-        "price": 4.49,
-        "veg": true
-      },
-      {
-        "id": "peri-peri-chips",
-        "name": "Peri Peri Chips",
-        "desc": "Crispy chips tossed in a bold, tangy peri peri seasoning.",
-        "price": 3.49,
-        "veg": true
-      },
-      {
-        "id": "papadam-2pc",
-        "name": "Papadam (2pcs)",
-        "desc": "Crisp, roasted papadam, served plain.",
-        "price": 1.99,
-        "veg": true
-      },
-      {
-        "id": "chicken-samosa-3pc",
-        "name": "Chicken Samosa (3 pcs)",
-        "desc": "Crispy pastry parcels filled with a savoury spiced chicken filling.",
-        "price": 3.49,
-        "veg": false
-      },
-      {
-        "id": "veg-samosa-3pc",
-        "name": "Veg Samosa (3 pcs)",
-        "desc": "Crispy pastry parcels filled with a savoury spiced vegetable filling.",
-        "price": 3.49,
-        "veg": true
-      }
+      { "id": "butter-chicken", "name": "Butter Chicken", "desc": "", "price": 8.59, "veg": false },
+      { "id": "chicken-karahi", "name": "Chicken Karahi", "desc": "", "price": 8.59, "veg": false },
+      { "id": "chicken-tikka-masala", "name": "Chicken Tikka Masala", "desc": "", "price": 8.59, "veg": false },
+      { "id": "chicken-bhuna", "name": "Chicken Bhuna", "desc": "", "price": 8.59, "veg": false },
+      { "id": "chicken-jalfrezi", "name": "Chicken Jalfrezi", "desc": "", "price": 8.59, "veg": false },
+      { "id": "chicken-balti", "name": "Chicken Balti", "desc": "", "price": 8.59, "veg": false }
+    ]
+  },
+  {
+    "id": "rice",
+    "label": "Rice",
+    "num": "09",
+    "note": "",
+    "items": [
+      { "id": "dal-chawal", "name": "Dal Chawal", "desc": "", "price": 5.99, "veg": true },
+      { "id": "rajma-chawal", "name": "Rajma Chawal", "desc": "", "price": 5.99, "veg": true },
+      { "id": "chole-chawal", "name": "Chole Chawal", "desc": "", "price": 5.99, "veg": true },
+      { "id": "jeera-rice", "name": "Jeera Rice", "desc": "", "price": 3.99, "veg": true },
+      { "id": "pulav-rice", "name": "Pulav Rice", "desc": "", "price": 2.99, "veg": true },
+      { "id": "curd-rice", "name": "Curd Rice", "desc": "", "price": 3.99, "veg": true },
+      { "id": "mushroom-rice", "name": "Mushroom Rice", "desc": "", "price": 3.99, "veg": true }
+    ]
+  },
+  {
+    "id": "snacks",
+    "label": "Snacks",
+    "num": "10",
+    "note": "",
+    "items": [
+      { "id": "onion-bajji", "name": "Onion Bajji", "desc": "", "price": 2.99, "veg": true },
+      { "id": "cabbage-pakora", "name": "Cabbage Pakora", "desc": "", "price": 2.99, "veg": true },
+      { "id": "egg-bajji", "name": "Egg Bajji", "desc": "", "price": 2.99, "veg": false },
+      { "id": "fried-boiled-egg", "name": "Fried Boiled Egg", "desc": "", "price": 2.99, "veg": false },
+      { "id": "vegetable-samosa", "name": "Vegetable Samosa", "desc": "", "price": 2.99, "veg": true },
+      { "id": "chicken-samosa", "name": "Chicken Samosa", "desc": "", "price": 2.99, "veg": false },
+      { "id": "pungulu-with-chutney", "name": "Pungulu with Chutney", "desc": "", "price": 3.99, "veg": true }
     ]
   },
   {
     "id": "breads",
     "label": "Breads",
-    "num": "03",
-    "note": "Fresh from the tandoor, to go with any curry.",
+    "num": "11",
+    "note": "",
     "items": [
-      {
-        "id": "butter-naan",
-        "name": "Butter Naan",
-        "desc": "Soft, fluffy tandoor-baked naan brushed generously with melted butter.",
-        "price": 1.99,
-        "veg": true
-      }
+      { "id": "naan", "name": "Naan", "desc": "", "price": 1.99, "veg": true },
+      { "id": "roti", "name": "Roti", "desc": "", "price": 0.99, "veg": true },
+      { "id": "butter-naan", "name": "Butter Naan", "desc": "", "price": 2.59, "veg": true },
+      { "id": "garlic-coriander-naan", "name": "Garlic & Coriander Naan", "desc": "", "price": 2.59, "veg": true }
     ]
   },
   {
     "id": "desserts",
-    "label": "Sweets & Lassi",
-    "num": "09",
-    "note": "A sweet finish, chilled or warm.",
+    "label": "Desserts",
+    "num": "12",
+    "note": "",
     "items": [
-      {
-        "id": "gulab-jamun",
-        "name": "Gulab Jamun (3pcs)",
-        "desc": "Soft milk dumplings soaked in warm rose & cardamom syrup.",
-        "price": 2.99,
-        "veg": true
-      },
-      {
-        "id": "salted-lassi",
-        "name": "Salted Lassi",
-        "desc": "Chilled, churned yoghurt drink, lightly salted.",
-        "price": 1.99,
-        "veg": true
-      },
-      {
-        "id": "sweet-lassi",
-        "name": "Sweet Lassi",
-        "desc": "Chilled, churned yoghurt drink, lightly sweetened.",
-        "price": 2.99,
-        "veg": true
-      },
-      {
-        "id": "mango-lassi",
-        "name": "Mango Lassi",
-        "desc": "Chilled, churned yoghurt drink blended with sweet mango.",
-        "price": 3.99,
-        "veg": true
-      }
+      { "id": "chocolate-cake", "name": "Chocolate Cake", "desc": "", "price": 2.99, "veg": true },
+      { "id": "strawberry-cake", "name": "Strawberry Cake", "desc": "", "price": 2.99, "veg": true },
+      { "id": "gulab-jamun", "name": "Gulab Jamun", "desc": "", "price": 2.99, "veg": true }
+    ]
+  },
+  {
+    "id": "milkshakes",
+    "label": "Milkshakes",
+    "num": "13",
+    "note": "",
+    "items": [
+      { "id": "banana-shake", "name": "Banana Shake", "desc": "", "price": 2.99, "veg": true },
+      { "id": "banana-indulgence", "name": "Banana Indulgence", "desc": "", "price": 4.99, "veg": true },
+      { "id": "avocado-hype-shake", "name": "Avocado Hype Shake", "desc": "", "price": 4.99, "veg": true },
+      { "id": "ferrero-rocher-milkshake", "name": "Ferrero Rocher Milkshake", "desc": "", "price": 4.99, "veg": true },
+      { "id": "kinder-bueno-milkshake", "name": "Kinder Bueno Milkshake", "desc": "", "price": 4.99, "veg": true },
+      { "id": "oreo-milkshake", "name": "Oreo Milkshake", "desc": "", "price": 4.99, "veg": true },
+      { "id": "biscoff-shake", "name": "Biscoff Shake", "desc": "", "price": 4.99, "veg": true },
+      { "id": "chocolate-shake", "name": "Chocolate Shake", "desc": "", "price": 4.99, "veg": true },
+      { "id": "cold-coffee", "name": "Cold Coffee", "desc": "", "price": 4.99, "veg": true },
+      { "id": "mango-lassi", "name": "Mango Lassi", "desc": "", "price": 3.99, "veg": true }
     ]
   }
 ]
