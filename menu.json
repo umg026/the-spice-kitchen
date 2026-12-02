@@ -6,8 +6,8 @@
     "note": "",
     "items": [
       { "id": "hyderabadi-chicken-dum-biryani", "name": "Hyderabadi Chicken Dum Biryani", "desc": "", "price": 5.99, "veg": false },
-      { "id": "aromas-special-65-biryani", "name": "Aromas Special 65 Biryani", "desc": "", "price": 6.99, "veg": false },
-      { "id": "aromas-special-biryani", "name": "Aromas Special Biryani", "desc": "Served with dum piece, 65 and boiled egg.", "price": 8.99, "veg": false }
+      { "id": "spice-special-65-biryani", "name": "Spice's Special 65 Biryani", "desc": "", "price": 6.99, "veg": false },
+      { "id": "spice-special-biryani", "name": "Spice's Special Biryani", "desc": "Served with dum piece, 65 and boiled egg.", "price": 8.99, "veg": false }
     ]
   },
   {
